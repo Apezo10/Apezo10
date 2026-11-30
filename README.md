@@ -2,7 +2,7 @@
   <img src="./assets/landing-header.svg" width="100%" alt="Adin Pezo — aerospace, robotics, and controls. NASA illustration of a lunar lander using navigation Doppler lidar for precision landing." />
 </p>
 
-I'm Adin, an aerospace engineering student at **Worcester Polytechnic Institute**. I like writing code that makes something move. Sometimes that's a robot; sometimes it's a few bodies orbiting each other on my screen.
+I'm Adin, an aerospace engineering student at **Worcester Polytechnic Institute**. I like writing code that makes something move. Sometimes that's a robot, sometimes it's a few bodies orbiting each other on my screen.
 
 Most of my work sits somewhere between mechanics, embedded software, and figuring out what a sensor is actually telling me.
 
